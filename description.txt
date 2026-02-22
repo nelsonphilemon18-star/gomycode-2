@@ -1,0 +1,1 @@
+I designed the landing page with a simple and clean layout. The header includes a navigation menu for easy movement around the page. The product section displays the items using cards no images, and CSS Grid was used to make the layout responsive on different screen sizes. Media queries were added to ensure the page looks good on both desktop and mobile devices.
